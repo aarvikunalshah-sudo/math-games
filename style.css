@@ -1,0 +1,31 @@
+body{
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding:0;
+    background-color:#ffbbebe3;
+    color:black;
+}
+
+.header{
+    background-color: rgb(194, 253, 233);
+    font-family:Lucida Handwriting;
+}
+
+.games{
+    background-color: rgb(255, 255, 180);
+    border: #ff83eee3;
+    border-width: 20px;
+    border-radius: 10px;
+    font-family: Garamond serif	Arial;
+    color:rgb(165, 122, 42);
+}
+
+.math-poster img{
+    width: 500px;
+    height:500px;
+    border-color: black;
+    border-radius: 5px;
+    border-width: 15px;
+    justify-content: center;
+    align-items: center;  
+}
